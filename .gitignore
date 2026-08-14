@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+.env.*
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data
+data/*.tmp
+data/*.bak
+
+# Generated datasets
+data/test_*.jsonl
+data/test_*.checkpoint.json
+data/research_papers.json
+
+# Intermediate/generated datasets
+data/*_enriched.jsonl
+data/*_raw.jsonl
+data/research_papers.jsonl
+data/startups.jsonl
+data/real_signals.jsonl
